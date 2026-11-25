@@ -38,7 +38,7 @@ Einige Aufgaben stehen jeden Tag zur Verfügung (z. B. „Öffne eine Saisonale 
 
 ### Wöchentliche Aufgaben
 
-Im oberen Bereich befinden sich die wöchentlichen Aufgaben. Jeden Montag werden die Aufgaben einer neuen Woche freigeschaltet. Die Wochenaufgaben können auch nach Ablauf der Woche noch erledigt werden.
+Im oberen Bereich befinden sich die wöchentlichen Aufgaben. Jeden Donnerstag werden die Aufgaben einer neuen Woche freigeschaltet. Die Wochenaufgaben können auch nach Ablauf der Woche noch erledigt werden.
 
 {% hint style="success" %}
 Damit es am Ende einer Pass-Season nicht zu stressig wird, gibt es in den letzten 1–3 Wochen keine neuen Aufgaben. So bleibt genug Zeit, die vorherigen Aufgaben zu erledigen.
