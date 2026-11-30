@@ -24,6 +24,8 @@ Auf der Startseite befindet sich eine Übersicht der Hauptfeatures des Servers. 
 
 In der **Brieftasche** siehst du auf einen Blick, wie viel Guthaben du auf GrieferGames hast. Du öffnest sie mit `/wallet`, `/brieftasche` oder `/portemonnaie`. Du findest sie außerdem als eigenes Thema im Hilfe-System. Auch im Menü der [Händler](../../features/die-handler.md) öffnest du sie mit einem Klick auf „Brieftasche“ unten rechts.
 
+<div align="center"><figure><img src="../../../.gitbook/assets/npeFB4z.png" alt="Bild"><figcaption></figcaption></figure></div>
+
 Oben stehen dein Bargeld (**Cash**), dein Guthaben auf der [Bank](../../waehrungen/in-game-geld-usd.md#bank) und deine **Kristalle**. Darunter folgen deine weiteren Währungen: **Adventure-Coins**, **Minigame-Tokens, **Swap-Tokens**, **Halloween Tokens** und **Prestige-Tokens**.
 
 {% hint style="info" %}
