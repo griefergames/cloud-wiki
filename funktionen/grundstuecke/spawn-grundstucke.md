@@ -52,8 +52,21 @@ Sollten Spawn-Grundstücke inaktiv oder unbebaut sein, können sie ganz einfach 
 
 Der Besitzer eines Spawn-Grundstücks darf bis zu 3 Monate offline sein, bis sein Grundstück aufgrund von Inaktivität verschoben werden kann.
 
+### Bebauungsfrist verlängern
+
+Brauchst du für dein Spawn-Grundstück mehr Zeit, stell dich darauf und beantrage mit `/spawnplot antrag <Tage> <Grund>` eine Verlängerung.
+
+### Hinweis auf Inaktivität
+
+Soll dein Spawn-Grundstück wegen Inaktivität verschoben werden, erscheint darauf ein Hologramm mit dem Hinweis, dass es demnächst verschoben wird.
+
+Bist du wieder aktiv, stell dich auf dein Grundstück und gib `/spawnplot iamback` ein. Das Hologramm verschwindet dann. Bei Fragen kannst du dich im Ticket-System melden.
+
 ### Freigabe der Spawn-Grundstücke
 
-Die Spawn-Grundstücke, die z. B. aufgrund von Inaktivität verschoben wurden, sind leer und mit einem roten Redstoneblock-Rand gekennzeichnet. Das bedeutet, dass sie bald vom Team freigegeben werden.
+Die Spawn-Grundstücke, die z. B. aufgrund von Inaktivität verschoben wurden, sind leer, mit einem roten Redstoneblock-Rand gekennzeichnet und gehören "AbgegrieftHD". Für die Registrierung freigegebene Grundstücke erkennst du zusätzlich an einem Hologramm in der Mitte. Stell dich auf das Grundstück und löse mit /spawnplot einen [Spawn-GS-Gutschein](https://items.griefergames.net/#Spawn-GS_Gutschein) ein. Damit erhältst du ein Los für die Auslosung. Für die Teilnahme musst du auf der Cloud seit 4 Monaten beim Bürgermeister als Bürger eingetragen sein.
 
-Die Freigabe passiert in der Regel in Livestreams und wird vorher öfter im Discord angekündigt. Bei der Freigabe wird der rote Rand durch einen grünen Smaragdblock-Rand ersetzt – ab diesem Moment können die Grundstücke über einen [Spawn-GS-Gutschein](https://items.griefergames.net/#Spawn-GS_Gutschein) beansprucht werden.
+Beim ersten Einlösen bekommst du eine Bestätigung. Löse den Gutschein direkt danach erneut ein. Dann wird er verbraucht und du erhältst 1 Los. Weitere Gutscheine geben dir weitere Lose für dasselbe Grundstück.
+Ein Gutschein "ab 3. Reihe" gilt erst ab der 3. Spawn-Reihe. In der 1. und 2. Reihe kannst du ihn nicht einlösen.
+
+Das Team lost einen Gewinner aus. Gewinnst du, wird dir das Grundstück übergeben. Alle deine Lose für dieses Grundstück verfallen dabei. Verlierst du oder wird die Auslosung abgebrochen, bekommst du deine Gutscheine zurück.
