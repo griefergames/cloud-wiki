@@ -14,7 +14,7 @@ Kann der Gewinn auch offline zugestellt werden (z.B. Rechte oder Geld), wird er 
 
 ## In-Game Store
 
-Über den **In-Game Store** könnt ihr **Kristalle und Kisten direkt im Spiel kaufen**, ohne dafür den Webshop öffnen zu müssen. Dabei könnt ihr genau die Menge kaufen, die ihr benötigt. Items können über `/ggshopdelivery` abgeholt werden.
+Über den **In-Game Store** könnt ihr **Kristalle und Kisten direkt im Spiel kaufen**, ohne dafür den Webshop öffnen zu müssen. Dabei könnt ihr genau die Menge kaufen, die ihr benötigt.
 
 1. Verknüpft einmalig ein **Zahlungsmittel über Stripe**.
 2. Wählt im In-Game Store die gewünschten Kristalle oder Kisten aus.
