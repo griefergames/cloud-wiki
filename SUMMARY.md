@@ -75,6 +75,7 @@
   * [Items mit Zufallswerten](funktionen/custom-items/items-mit-zufallswerten.md)
   * [Köpfe-Säbel](funktionen/custom-items/kopfe-sabel.md)
   * [Köpfe-Vergrößerer](funktionen/custom-items/kopfe-vergrosserer.md)
+  * [Kopf-Token](funktionen/custom-items/kopf-token.md)
   * [Laserschwerter](funktionen/custom-items/laserschwerter.md)
   * [Limitierte Gegenstandsnutzung](funktionen/features/limtierte-gegenstandsnutzung.md)
   * [Magische Leine](funktionen/custom-items/magische-leine.md)
