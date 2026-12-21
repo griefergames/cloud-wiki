@@ -74,6 +74,47 @@ Unbegrenzte Speicher können nur abgebaut oder zerstört werden, wenn keine Item
 
 ![](../../.gitbook/assets/5.png)
 
+## Unbegrenzter Bücherspeicher
+
+Der **unbegrenzte Bücherspeicher** lagert verzauberte Bücher. Er wird als gemeißeltes Bücherregal dargestellt und entsteht aus einem eigenen Rezept: 4 Truhen, 2 Netheritbarren, 1 Enderauge, 1 gemeißeltes Bücherregal und 1 verzaubertes Buch (oben in der Mitte).
+
+Jedes eingelagerte Buch wird in Stufe-1-Bücher umgerechnet. Eine höhere Stufe kostet doppelt so viele Stufe-1-Bücher wie die Stufe darunter: Stufe 2 kostet **2**, Stufe 3 kostet **4**, Stufe 4 kostet **8**. So kannst du Bücher in jeder Stufe wieder entnehmen, solange genug Stufe-1-Bücher vorhanden sind.
+
+Ein Buch mit mehreren Verzauberungen wird dabei aufgeteilt. Jede Verzauberung landet einzeln im Speicher.
+
+{% hint style="warning" %}
+Umbenannte Bücher, Bücher mit Fluch und weitere Verzauberungen auf demselben Buch sowie Bücher über der Maximalstufe der Verzauberung werden nicht eingelagert.
+{% endhint %}
+
+### Einlagern
+
+1. Halte ein verzaubertes Buch in der Hand.
+2. Rechtsklicke damit auf einen Platz des Bücherregals.
+
+Trichtern ist das Einlagern ebenfalls möglich. Es werden nur gültige verzauberte Bücher angenommen.
+
+### Entnehmen
+
+1. Klicke mit leerer Hand auf einen freien Platz des Regals. Alternativ schleichst du und klickst mit leeren Händen.
+2. Im Menü „Bücherspeicher“ siehst du je Verzauberung die Gesamtmenge als Stufe 1 und, wie viele Bücher höherer Stufen daraus werden.
+3. Klicke eine Verzauberung an und wähle im Menü „Entnehmen“ die gewünschte Stufe.
+
+Das Menü bleibt offen, damit du mehrere Bücher hintereinander entnehmen kannst. Ist das Inventar voll oder reichen die Bücher nicht, erscheint eine Meldung im Chat.
+
+### Bücher im Regal
+
+Über „Bücher im Regal“ legst du für die **ersten drei Plätze** fest, welches Buch dort stehen soll. Du wählst Verzauberung und Stufe. Liegt genug im Speicher, füllt sich der Platz von selbst nach, sobald das Buch entnommen wurde. So können auch Trichter die festgelegten Bücher abziehen.
+
+Linksklick ändert die Belegung, Rechtsklick entfernt sie.
+
+{% hint style="info" %}
+Die drei festgelegten Bücher zählen zum Speicher. Sie werden beim Entnehmen über das Menü mitverbraucht, wenn die restliche Menge nicht reicht.
+{% endhint %}
+
+### Abbau
+
+Der Bücherspeicher kann nur abgebaut werden, wenn keine Bücher mehr darin liegen. Solange etwas eingelagert ist, lässt er sich auch nicht durch Explosionen, Feuer oder den Wither zerstören.
+
 ## Mögliche Fehlerquellen
 
 ### Item-gebundener unbegrenzter Speicher
