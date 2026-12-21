@@ -60,3 +60,20 @@ Im [Case-Opening](../features/case-opening.md) kann das Recht gewonnen werden, u
 Um eine zweite Zeile hinzuzufügen, kann das Item noch einmal mit `/sign <Text>` signiert werden. Eine zweite Zeile kann nur hinzugefügt werden, wenn die erste Signatur von dir selbst stammt. Auch mit `/signinv` wird bei deinen bereits signierten Items die zweite Zeile ergänzt.
 
 Das Datum der Signatur wird dabei aktualisiert. Der Name (inkl. Rang) bleibt erhalten.
+
+## Inventar umbenennen
+
+Mit `/renameinv <Name>` gibst du allen Items in deinem Inventar denselben Anzeigenamen. Rüstung und Zweithand bleiben unverändert.
+
+1. `/renameinv <Name>` eingeben.
+2. Im Bestätigungsfenster bestätigen, dass wirklich alle Items umbenannt werden sollen.
+
+Der Name darf höchstens **50** Zeichen lang sein. Farbcodes zählen dabei nicht mit.
+
+{% hint style="info" %}
+Farbcodes im Namen funktionieren nur, wenn du auch am Amboss farbig umbenennen darfst. Ohne dieses Recht bleibt der Text so stehen, wie du ihn eingibst.
+{% endhint %}
+
+{% hint style="warning" %}
+Jedes umbenannte Item zählt danach als am Amboss umbenannt. Weitere Arbeiten am Amboss werden dadurch teurer, bis der Amboss irgendwann „Zu teuer!“ anzeigt.
+{% endhint %}
