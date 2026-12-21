@@ -84,6 +84,8 @@ Die vorgegebenen Rollen sind dabei nur ein Vorschlag. Ihr könnt sie jederzeit n
 
 Ihr könnt jederzeit **neue Rollen erstellen** und nicht mehr benötigte Rollen wieder löschen.
 
+In der Rollenübersicht findet ihr unten rechts den Knopf „Reihenfolge ändern“. Darüber tauscht ihr zwei Rollen gegeneinander aus. Die oberste Rolle, die Owner-Rolle, lässt sich dabei nicht verschieben. Sie bleibt immer an erster Stelle.Die Reihenfolge entscheidet, wen ihr verwalten dürft. Rollen zuweisen und Mitglieder kicken geht nur bei Mitgliedern, deren Rolle unter eurer eigenen steht. Eine Rolle löschen könnt ihr ebenfalls nur, wenn sie unter eurer eigenen steht.
+
 {% hint style="info" %}
 Jede Rolle muss mindestens einem Mitglied zugewiesen sein, bevor ihr eine neue Rolle erstellen könnt.
 {% endhint %}

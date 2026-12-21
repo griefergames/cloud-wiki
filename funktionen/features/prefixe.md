@@ -1,4 +1,4 @@
-# 🖌️ Prefixe
+# 🖌️ Prefixe & Suffixe
 
 Mit Prefixen hat jeder Spieler die Möglichkeit, seinen Namen in der Tabliste und im Chat anzupassen und ihm einen neuen Look zu verpassen.
 
@@ -81,3 +81,15 @@ Der Prefix-Rang ist ein rein kosmetischer "Rang", welcher keinen Einfluss auf di
 Prefix-Ränge können in verschiedenen Kisten des [Case-Openings](case-opening.md) erhalten werden. Die Dauer des jeweiligen Ranges findest du in der Beschreibung des Items.
 
 <figure><img src="../../.gitbook/assets/NDZjnNd.png" alt=""><figcaption></figcaption></figure>
+
+### Suffix
+
+Mit Suffixen kannst du deinen Namen um kleine Icons ergänzen. Die Icons stehen hinter deinem Namen im Chat und in der Tabliste. 
+
+Über den Befehl `/suffix` kommt man in das Suffix-Menü. Oben siehst du deine Slots, darunter die verfügbaren Suffixe. Ein Suffix, den du noch nicht freigeschaltet hast, ist in der Liste sichtbar, lässt sich aber nicht setzen.
+
+Es gibt höchstens 5 Slots. Jeder Spieler startet mit 1 Slot. Weitere Slots werden freigeschaltet, zum Beispiel über Ränge oder einlösbare Rechte. Slots, die du noch nicht freigeschaltet hast, sind im Menü rot markiert. Hast du mehr Suffixe gesetzt, als dir Slots zustehen, werden die überzähligen beim Öffnen des Menüs entfernt. Die übrigen Icons bleiben in ihrer Reihenfolge erhalten.
+
+{% hint style="info" %}
+Welche Suffixe es gibt und wie du sie freischaltest, steht in der Beschreibung des jeweiligen Eintrags im Suffix-Menü. Neue Suffixe können in verschiedenen Kisten des [Case-Openings](#/funktionen/features/das-case-opening) erhalten werden.
+{% endhint %}
