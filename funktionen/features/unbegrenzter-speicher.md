@@ -115,6 +115,47 @@ Die drei festgelegten Bücher zählen zum Speicher. Sie werden beim Entnehmen ü
 
 Der Bücherspeicher kann nur abgebaut werden, wenn keine Bücher mehr darin liegen. Solange etwas eingelagert ist, lässt er sich auch nicht durch Explosionen, Feuer oder den Wither zerstören.
 
+## Unbegrenzter Trankspeicher
+
+Der **unbegrenzte Trankspeicher** lagert Tränke. Er wird als Braustand dargestellt und entsteht aus einem eigenen Rezept: 4 Truhen, 2 Netheritbarren, 1 Enderauge, 1 Braustand und 1 Trank (oben in der Mitte).
+
+Jede Sorte wird einzeln gezählt. Trinkbare Tränke, Wurftränke und Verweiltränke sind eigene Sorten, ebenso die normale, die verlängerte und die verstärkte Variante. Du kannst jede Sorte einzeln wieder entnehmen.
+
+In einem Trankspeicher wird nicht gebraut. Zutat und Blaze-Pulver werden wie ein Trank eingelagert, sobald du sie hineinlegst.
+
+{% hint style="warning" %}
+Umbenannte Tränke, Tränke mit eigener Farbe, eigenem Namen oder zusätzlichen Effekten sowie alle anderen Gegenstände werden nicht eingelagert. Getränkte Pfeile gehören nicht dazu.
+{% endhint %}
+
+### Einlagern
+
+1. Halte einen Trank in der Hand.
+2. Rechtsklicke damit auf den Braustand.
+
+Trichtern ist das Einlagern ebenfalls möglich. Es werden nur gültige Tränke angenommen.
+
+### Entnehmen
+
+1. Rechtsklicke mit leerer Hand auf den Braustand.
+2. Im Menü „Trankspeicher“ siehst du je Trank die Gesamtmenge und die Menge je Sorte.
+3. Klicke einen Trank an und wähle im Menü „Entnehmen“ die gewünschte Sorte.
+
+Das Menü bleibt offen, damit du mehrere Tränke hintereinander entnehmen kannst. Ist das Inventar voll oder ist der Trank nicht im Speicher, erscheint eine Meldung im Chat.
+
+### Tränke im Braustand
+
+Über „Tränke im Braustand“ legst du für die **drei Plätze** fest, welcher Trank dort stehen soll. Du wählst Trank und Sorte. Liegt genug im Speicher, füllt sich der Platz von selbst nach, sobald der Trank entnommen wurde. So können auch Trichter die festgelegten Tränke abziehen.
+
+Linksklick ändert die Belegung, Rechtsklick entfernt sie.
+
+{% hint style="info" %}
+Die drei festgelegten Tränke zählen zum Speicher. Sie werden beim Entnehmen über das Menü mitverbraucht, wenn die restliche Menge nicht reicht.
+{% endhint %}
+
+### Abbau
+
+Der Trankspeicher kann nur abgebaut werden, wenn keine Tränke mehr darin liegen. Solange etwas eingelagert ist, lässt er sich auch nicht durch Explosionen oder den Wither zerstören.
+
 ## Mögliche Fehlerquellen
 
 ### Item-gebundener unbegrenzter Speicher
