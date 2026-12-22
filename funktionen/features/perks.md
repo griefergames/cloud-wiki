@@ -54,7 +54,17 @@ Löst du ein Perk ein, das du noch nicht besessen hast oder das bereits abgelauf
 
 ### Perks aktivieren / deaktivieren
 
-Um ein Perk zu aktivieren oder zu deaktivieren, klicke im Perk-Menü `/perks` auf das gewünschte Perk. Das Perk zeigt seinen Status in der Item-Beschreibung (Lore) an. Zudem wird ein aktiviertes Perk im Menü verzaubert dargestellt.
+Um ein Perk zu aktivieren oder zu deaktivieren, klicke im Perk-Menü `/perks` mit der linken Maustaste auf das gewünschte Perk. Das Perk zeigt seinen Status in der Item-Beschreibung (Lore) an. Zudem wird ein aktiviertes Perk im Menü verzaubert dargestellt.
+
+### Automatische Verlängerung
+
+Die automatische Verlängerung ist für jedes Perk mit Laufzeit standardmäßig aktiviert. Solange sie aktiv ist, läuft das Perk über den Tageswechsel weiter und verbraucht dabei einen weiteren Tag.
+
+Mit einem Rechtsklick auf das Perk im Menü `/perks` schaltest du die automatische Verlängerung aus oder wieder ein. In der Item-Beschreibung siehst du, ob sie aktiviert oder deaktiviert ist.
+
+{% hint style="info" %}
+Ist die automatische Verlängerung deaktiviert, wird das Perk vor dem nächsten Tageswechsel abgeschaltet. Dabei wird kein weiterer Tag verbraucht. Die verbleibende Laufzeit bleibt erhalten, bis du das Perk wieder aktivierst.
+{% endhint %}
 
 ### Laufzeitberechnung
 
