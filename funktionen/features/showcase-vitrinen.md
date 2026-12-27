@@ -10,7 +10,7 @@ Die Showcase-Truhe ist ein Behältnis, das von anderen Spielern geöffnet werden
 
 Showcase-Truhen können zwar durch Freigabe des entsprechenden Materials oder durch Vertrauen des Spielers von anderen Spielern geöffnet werden, jedoch kann nur der Grundstücksbesitzer Items hineinlegen oder entnehmen.
 
-Damit andere Spieler den Inhalt der Kiste einsehen, aber nicht ändern können, muss die Use-Flag für den entsprechenden Behälter gesetzt werden. Das geschieht mit dem Befehl `/p flag set use <Item-Name>`. Für Redstone-Truhen lautet der Befehl also `/p flag set use trapped_chest`.
+Damit andere Spieler den Inhalt der Kiste einsehen, aber nicht ändern können, muss die Use-Flag für den entsprechenden Behälter gesetzt werden. Das geschieht mit dem Befehl `/p flag set use <Item-Name>`. Für Redstone-Truhen lautet der Befehl also `/p flag set use trapped_chest`. ACHTUNG: Je nach ID gebt ihr damit ALLE Kisten frei.
 
 {% hint style="warning" %}
 Die Flag gilt für **alle Behälter dieses Typs auf dem Grundstück**, nicht nur für den Showcase.
