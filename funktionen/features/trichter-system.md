@@ -60,7 +60,7 @@ Radius 0 deaktiviert das Einsammeln von Items aus der Luft.
 
 ### Verbundener Trichter
 
-Über die <img src="../../.gitbook/assets/image (11).png" alt="" data-size="line"> <mark style="color:orange;">**Trichterverbindung**</mark> kann das Ziel des Trichters direkt ausgewählt werden. Das Ziel kann in einem Umkreis von <mark style="color:orange;">**30 Blöcken**</mark> gewählt werden.
+Über die ![](https://raw.githubusercontent.com/griefergames/cloud-wiki/master/.gitbook/assets/image%20%2811%29.png) **Trichterverbindung** kann das Ziel des Trichters direkt ausgewählt werden. Das Ziel kann in einem Umkreis von **30 Blöcken** gewählt werden. Trichter können nicht über die Straße verbunden werden. 
 
 {% hint style="info" %}
 Trichter können mit allen Blöcken verbunden werden, die ein Inventar haben – also mit allen Blöcken, in die ein Trichter auch standardmäßig weiterleiten kann.
