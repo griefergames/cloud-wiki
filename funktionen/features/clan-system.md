@@ -1,3 +1,7 @@
+---
+description: Clans gründen, Mitglieder verwalten und die besten Clans vergleichen
+---
+
 # 👥 Clan-System
 
 In einem Clan kann man sich mit anderen Spielern zusammentun, um gemeinsam zu spielen, sich gegenseitig zu unterstützen und gemeinsame Ziele zu erreichen.
@@ -22,6 +26,7 @@ Die Items können von jedem Mitglied des Clans eingelöst werden.
 | --------------------------------- | ------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------- |
 | /clan                             | Zeigt das Clan-Menü                        | ![](<../../.gitbook/assets/image (106).png>)                                                                              |
 | /clan info \<Clan-Tag>            | Öffnet die Info eines bestimmten Clans     | ![](<../../.gitbook/assets/image (105).png>)                                                                              |
+| /clan top                         | Öffnet die Clan-Topliste                   |                                                                                                                           |
 | /clan invite \<NAME>              | Lade einen Spieler in den Clan ein         |                                                                                                                           |
 | /clan kick \<NAME>                | Entferne einen Spieler aus dem Clan        |                                                                                                                           |
 | /clan leave                       | Verlasse deinen Clan                       |                                                                                                                           |
@@ -65,6 +70,29 @@ Clan-Homes können alle Mitglieder nutzen. Setzen und löschen dürfen sie nur R
 
 {% hint style="warning" %}
 Clan-Homes lassen sich nur dort setzen, wo auch normale Homes erlaubt sind.
+{% endhint %}
+
+## Clan-Topliste
+
+Mit `/clan top` seht ihr die besten Clans. Dieselbe Übersicht öffnet ihr im Clan-Menü über „Clan-Topliste“. Angezeigt werden die ersten **100 Plätze**. Ein Klick auf einen Eintrag öffnet die Clan-Info.
+
+Es gibt mehrere Toplisten. Zwischen ihnen wechselt ihr oben in der Übersicht:
+
+* **Reichste Clans**, nach dem Guthaben auf dem Clan-Konto.
+* **Größte Clans**, nach der Anzahl der Mitglieder.
+* **Meiste freigeschaltete Plätze**.
+* **Aktivste Clans**, nach der Spielzeit aller Mitglieder in den letzten **30 Tagen**.
+* **Meiste aktive Mitglieder**, nach Mitgliedern, die in den letzten **30 Tagen** online waren.
+* **Reichste Mitglieder (öffentlich)**, nach Bargeld und Bankkonto der Mitglieder. Es zählen nur Kontostände, die im Profil öffentlich sind.
+
+Geldbeträge werden nur ungefähr angezeigt, andere Werte als ganze Zahl. Unter der Liste steht, von wann der Stand ist. Die Werte werden einmal täglich neu berechnet.
+
+{% hint style="info" %}
+Ein Clan erscheint in keiner Topliste, solange die Owner-Rolle das nicht einschaltet. Unter `/clan` öffnet ihr die Einstellungen und dort „In Toplisten anzeigen“. Dort legt ihr für jede Topliste einzeln fest, ob euer Clan dort erscheint.
+{% endhint %}
+
+{% hint style="warning" %}
+Clans ohne einen Wert über 0 werden in der jeweiligen Topliste nicht platziert. Ist euer Clan ausgeblendet oder noch nicht platziert, steht das unten bei eurem Clan.
 {% endhint %}
 
 ## Clan-Rollen
